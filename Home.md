@@ -15,9 +15,10 @@ The game will go black from a random time interval the minimum being 50 seconds 
 
 The game will include some platforming and some wall jumping because, wall jumping is awesome.
 
+
+
 ![](https://media.discordapp.net/attachments/764926514109480960/831112899782377502/unknown.png?width=1173&height=666)
 
-https://www.youtube.com/watch?v=LRgpXUZZUZE
 
 
 
