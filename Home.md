@@ -41,6 +41,9 @@ I attempted to make the game 3D, due to one feedback forum. It was too confusing
 
 I made the game much more parkour based rather than rng based. I made the player have a gun that would shoot two lasers. The green laser turns certain objects invisible and the purple laser makes certain objects visible. When an object is invisible it loses collision allowing for players to abuse the Unity Physics system. 
 
+New Concept:
+You are a man on Mars and testing out a physics invisibility gun for a company named Aperature Science in space. Reach the end to win the game.
+
 4th Week+:
 
 From much feedback from the players, they said that the game, although fun was dull due to the scenery,  I added collectables to make the games more interesting. I added a post processing and a skybox to make the game much more vibrant.
@@ -48,7 +51,8 @@ From much feedback from the players, they said that the game, although fun was d
 Aim of the Game:
 Reach the end of the goal, then you are prompted to play hard mode, which requires you to have and manipulate physics of objects using the gun.
 
+
 Things I would change again:
 
-I would add more platforms, and levels to make the game much more longer to play, increase the length of the first level, add more Camera angles
+I would add more platforms, and levels to make the game much more longer to play, increase the length of the first level, add more Camera angles. Add more enemies to make the game much more thrilling and enemies to escape from allowing for more increased tension. Having a final boss would compliment this.
 
