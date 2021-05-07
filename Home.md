@@ -56,3 +56,5 @@ Things I would change again:
 
 I would add more platforms, and levels to make the game much more longer to play, increase the length of the first level, add more Camera angles. Add more enemies to make the game much more thrilling and enemies to escape from allowing for more increased tension. Having a final boss would compliment this.
 
+Note: Some assets are in the project but are not in the build.
+
